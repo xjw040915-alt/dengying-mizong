@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>灯影迷踪 · 六键挑战</title>
+  <meta name="description" content="最强大脑灯影迷踪六键灯阵试玩" />
+  <style>
+:root{font-family:"Microsoft YaHei","PingFang SC",sans-serif;color:#f5f4ef;background:#07111d;font-synthesis:none}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse 70% 45% at 50% -10%,#25415a 0%,transparent 80%),#07111d}button{font:inherit;cursor:pointer}.shell{max-width:1240px;margin:auto;padding:0 28px}.masthead{height:84px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #33465a}.brand{font-weight:800;font-size:22px;letter-spacing:.08em}.brand-mark{color:#f9cd71;margin-right:8px}.brand-sub{font-size:14px;color:#a9bdcf;font-weight:400;margin-left:12px}.episode,.overline,.eyebrow{font-size:12px;letter-spacing:.22em;color:#8ba6bc}.intro{padding:47px 0 36px}.eyebrow{color:#f6ce78;font-weight:700}.intro h1{font-size:clamp(32px,4vw,51px);margin:12px 0 13px;letter-spacing:.03em}.intro p{color:#b6c6d4;font-size:17px;margin:0}.arena{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(340px,.85fr);gap:22px}.main-board,.target-card,.control-card,.history,.rules{background:#102031;border:1px solid #294056;border-radius:16px}.main-board{padding:30px 34px 25px;min-height:572px;background:radial-gradient(circle at 49% 45%,#1d3348,#102031 76%)}.board-head{display:flex;align-items:end;justify-content:space-between}.board-head h2,.side h2,.below h2{font-size:22px;margin:8px 0 0}.moves strong{font-size:32px;color:#f9cd71}.moves span{font-size:14px;color:#a9bdcf}.moves .over{color:#ff8c8c}.board{display:grid;grid-template-columns:repeat(var(--board-size,5),1fr);aspect-ratio:1;width:min(100%,380px);margin:36px auto 30px;gap:clamp(3px,calc(60px / var(--board-size,5)),12px);padding:18px;border:1px solid #35506a;background:#0a1726;border-radius:20px;box-shadow:inset 0 0 38px #07111d}.lamp{border-radius:50%;background:#314255;box-shadow:inset 0 3px 8px #0b1725,0 0 0 2px #4b6074;transition:background .25s,box-shadow .25s;transition-delay:var(--delay)}.lamp.on{background:radial-gradient(circle at 42% 35%,#fff8d5 0%,#fce0a0 37%,#e7a847 77%);box-shadow:0 0 16px #e9ad4b,0 0 32px #ba7f27,inset 0 0 6px #fff3ca}.board-foot{display:flex;justify-content:space-between;gap:16px;color:#a9bdcf;font-size:14px}.board-foot .win{color:#8fe3bd;font-weight:700}.side{display:flex;flex-direction:column;gap:22px}.target-card{padding:23px 26px 12px}.target-board{width:184px;gap:6px;padding:10px;border-radius:11px;margin:12px auto 10px}.target-board .lamp.on{box-shadow:0 0 8px #d9a852}.target-card p{text-align:center;color:#8ba6bc;font-size:12px;margin:0 0 4px}.control-card{padding:23px 26px;flex:1}.controls{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin-top:20px}.action{display:flex;align-items:center;gap:10px;text-align:left;min-height:66px;border-radius:10px;padding:8px 10px;background:#182d42;color:#f2f4f4;border:1px solid #34506a;transition:transform .15s,background .15s,border-color .15s}.action:hover{transform:translateY(-2px);background:#203b52;border-color:#caa460}.action:focus-visible,.utility button:focus-visible,summary:focus-visible{outline:3px solid #f9cd71;outline-offset:3px}.key{color:#f9cd71;font-size:15px;font-weight:800}.action strong{display:block;font-size:14px}.action small{display:block;font-size:11px;color:#8ea9bf;margin-top:4px}.action-arrow{margin-left:auto;color:#66869f}.utility{display:flex;gap:10px;margin-top:16px}.utility button{background:transparent;color:#c4d2df;border:1px solid #3a556c;border-radius:9px;padding:10px 14px}.utility button:hover{border-color:#f9cd71;color:#f9cd71}.utility button:disabled{opacity:.45;cursor:default}.below{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:22px 0 32px}.history,.rules{padding:24px 26px}.path{margin-top:15px;min-height:45px;display:flex;gap:8px;flex-wrap:wrap;color:#9cb1c4}.path-chip{background:#1c344b;border:1px solid #3d607c;border-radius:7px;padding:8px 10px;color:#e1ebf2;font-size:13px}.rules summary{list-style:none;cursor:pointer;font-weight:700;font-size:18px}.rules summary::-webkit-details-marker{display:none}.rules summary span{float:right;color:#f9cd71}.rule-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 15px}.rule-grid p{color:#afc1d0;font-size:13px;line-height:1.55}.rule-grid b{display:block;color:#f8d083;font-size:14px}.rule-note{font-size:12px;color:#8ba6bc;line-height:1.6}footer{border-top:1px solid #294056;padding:22px 0 34px;color:#668298;font-size:12px}@media(max-width:850px){.arena,.below{grid-template-columns:1fr}.side{display:grid;grid-template-columns:1fr 1.5fr}.main-board{min-height:auto}.board{max-width:340px}}@media(max-width:620px){.shell{padding:0 16px}.masthead{height:70px}.episode{display:none}.intro{padding:36px 0 28px}.intro p{font-size:15px}.main-board{padding:24px 18px}.board{gap:8px;padding:12px}.side{grid-template-columns:1fr}.target-card{padding-bottom:18px}.controls{gap:7px}.action{min-height:62px}.board-foot{font-size:12px}.below{margin-top:16px}}
+
+.below{grid-template-columns:1fr}
+
+
+.size-settings{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 24px;color:#b6c6d4}.size-settings select,.size-settings button{font:inherit;color:#f5f4ef;background:#182d42;border:1px solid #577087;border-radius:8px;padding:10px 14px}.size-settings small{color:#8ba6bc}.target-board{gap:clamp(2px,calc(30px / var(--board-size,5)),6px)}@media(max-width:620px){.board{gap:clamp(3px,calc(40px / var(--board-size,5)),8px)}}
+.action.demo-active{background:#594422;border-color:#ffdc86;box-shadow:0 0 0 3px #f9cd7166}.lamp.changed{outline:2px solid #89d9ff;outline-offset:3px}.answer-step{display:inline-block;padding:2px 6px;border-radius:5px}.answer-step.active{background:#f9cd71;color:#07111d;font-weight:bold}.demo-controls{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}.demo-controls button{font:inherit;padding:10px 14px;border-radius:8px;border:1px solid #577087;background:#182d42;color:#f5f4ef}.demo-controls button:disabled{opacity:.45;cursor:default}.demo-speed{margin-top:20px;color:#b6c6d4;font-size:14px}.demo-speed select{font:inherit;color:#f5f4ef;background:#182d42;border:1px solid #577087;border-radius:8px;padding:8px;max-width:100%}#demoStatus{font-size:13px;color:#b6c6d4;line-height:1.6}.demo-controls button:focus-visible,.demo-speed select:focus-visible{outline:3px solid #f9cd71;outline-offset:3px}</style>
+</head>
+<body>
+  <main class="shell">
+    <header class="masthead">
+      <div class="brand"><span class="brand-mark">✦</span> 灯影迷踪 <span class="brand-sub">六键挑战</span></div>
+      <div class="episode" id="episode">5 × 5 灯阵 · 6 步目标</div>
+    </header>
+    <section class="intro">
+      <div class="eyebrow">空间推演 / 规则探索</div>
+      <h1>让灯光，回到指定的位置。</h1>
+      <p>六个按钮各有不同效果。观察盘面、决定顺序，在设定步数内复现目标灯阵。</p>
+    </section>
+    <section class="size-settings" aria-label="盘面设置"><label for="size">盘面大小</label><select id="size"><option value="5">5 × 5</option><option value="7">7 × 7</option><option value="9">9 × 9</option><option value="11">11 × 11</option><option value="13">13 × 13</option><option value="15">15 × 15</option></select><label for="steps">生成步数</label><input id="steps" type="number" min="1" max="100" step="1" value="6" style="width:90px;font:inherit;padding:10px;background:#182d42;color:#fff;border:1px solid #577087;border-radius:8px"><button id="newPuzzle" type="button">换一道题</button><small>尺寸或步数改变后自动换题。支持 1–100 步；答案为生成路径，可能存在更短解。</small></section>
+    <section class="arena" aria-label="游戏盘面">
+      <div class="main-board">
+        <div class="board-head"><div><span class="overline">CURRENT PATTERN</span><h2>当前盘面</h2></div><div class="moves"><strong id="count">0</strong><span id="stepLimit"> / 6 步</span></div></div>
+        <div id="board" class="board" role="img" aria-label="当前五乘五灯阵"></div>
+        <div class="board-foot"><span id="status" aria-live="polite">选择一个按钮，观察灯阵变化。</span><span id="litCount">亮灯 0 / 25</span></div>
+      </div>
+      <div class="side">
+        <div class="target-card"><div class="overline">TARGET PATTERN</div><h2>目标盘面</h2><div id="target" class="board target-board" role="img" aria-label="目标五乘五灯阵"></div><p>● 亮灯　○ 灭灯</p></div>
+        <div class="control-card"><div class="overline">CONTROL PANEL</div><h2>六个按钮</h2><div id="controls" class="controls"></div><div class="demo-speed"><label for="demoSpeed">演示速度</label> <select id="demoSpeed"><option value="600">快 · 每步 0.6 秒</option><option value="1200" selected>标准 · 每步 1.2 秒</option><option value="2000">慢 · 每步 2 秒</option><option value="3000">讲解 · 每步 3 秒</option><option value="5000">讲解 · 每步 5 秒</option></select></div><div class="demo-controls"><button type="button" id="demoStart">▶ 自动演示答案</button><button type="button" id="demoSingle">⏭ 单步演示</button><button type="button" id="demoPause" disabled>暂停</button><button type="button" id="demoStop" disabled>停止</button></div><p id="demoStatus" aria-live="polite">演示从初始盘面开始，单步演示每次执行一个答案步骤；蓝色轮廓标出亮灭发生变化的灯位。</p><div class="utility"><button id="undo" type="button">↶ 撤销一步</button><button id="reset" type="button">⟲ 重置盘面</button></div></div>
+      </div>
+    </section>
+    <section class="below"><div class="history"><span class="overline">YOUR PATH</span><h2>按键记录</h2><div id="path" class="path">尚未按键</div></div></section>
+    <section class="history" style="margin-bottom:24px" aria-label="参考答案"><h2 style="margin-top:0">参考答案</h2><p id="answer" style="line-height:1.9;overflow-wrap:anywhere" aria-live="polite"></p><p class="rule-note">从初始盘面依次按下以上编号即可到达目标。此答案为生成路径，不保证最短；重置盘面后可重新按答案操作。</p></section><footer>灯影迷踪 · 六键玩法试玩</footer>
+  </main>
+  <script>
+let N=5;
+let START = ['01100','01011','10101','11010','00110'].join('');
+let GOAL = ['00100','01110','11111','01110','00100'].join('');
+let stepLimit=6;
+let SOLUTION = [3,6,2,1,5,1];
+
+function ring(lo, hi) {
+  const cells = [];
+  for (let c=lo;c<=hi;c++) cells.push(lo*N+c);
+  for (let r=lo+1;r<=hi;r++) cells.push(r*N+hi);
+  for (let c=hi-1;c>=lo;c--) cells.push(hi*N+c);
+  for (let r=hi-1;r>lo;r--) cells.push(r*N+lo);
+  return cells;
+}
+
+function press(state, key) {
+  if (typeof state !== 'string' || state.length !== N*N || /[^01]/.test(state)) throw new Error('Invalid board');
+  if (!Number.isInteger(key) || key < 1 || key > 6) throw new Error('Invalid button');
+  const next = [...state];
+  if (key <= 2) {
+    const cells = key === 1 ? ring(0,N-1) : ring(1,N-2);
+    const direction = key === 1 ? 1 : -1;
+    cells.forEach((from,i) => { next[cells[(i+direction+cells.length)%cells.length]] = state[from]; });
+  } else if (key <= 4) {
+    for (let r=0;r<N;r++) for(let c=0;c<N;c++) {
+      const from=r*N+c;
+      const to=key===3 ? r*N+(N-1-c) : (N-1-r)*N+c;
+      next[to]=state[from];
+    }
+  } else {
+    for (let r=0;r<N;r++) for (let c=0;c<N;c++) {
+      if (key===6 || r===Math.floor(N/2) || c===Math.floor(N/2)) {
+        const idx=r*N+c;
+        next[idx]=state[idx]==='1'?'0':'1';
+      }
+    }
+  }
+  return next.join('');
+}
+
+
+let state=START;
+let history=[];
+let demoTimer=null,demoRunning=false,demoPaused=false,demoIndex=0;
+const $=id=>document.getElementById(id);
+
+function drawBoard(el, value) {
+  el.style.setProperty('--board-size',N);
+  el.replaceChildren(...[...value].map((v,i)=>{
+    const cell=document.createElement('span');
+    cell.className='lamp'+(v==='1'?' on':'');
+    cell.setAttribute('aria-hidden','true');
+    cell.style.setProperty('--delay',`${(i%N)*12+Math.floor(i/N)*8}ms`);
+    return cell;
+  }));
+  el.setAttribute('aria-label',Array.from({length:N},(_,r)=>`第${r+1}行 ${value.slice(r*N,r*N+N).replaceAll('1','亮').replaceAll('0','灭')}`).join('；'));
+}
+
+function render(message) {
+  drawBoard($('board'),state);
+  $('count').textContent=history.length;
+  $('litCount').textContent=`亮灯 ${[...state].filter(v=>v==='1').length} / ${N*N}`;
+  $('path').replaceChildren();
+  if (!history.length) $('path').textContent='尚未按键';
+  else history.forEach((entry,i)=>{
+    const chip=document.createElement('span');chip.className='path-chip';chip.textContent=`第 ${i+1} 步 · 按钮 ${String(entry.key).padStart(2,'0')}`;$('path').append(chip);
+  });
+  $('undo').disabled=!history.length;
+  $('status').textContent=state===GOAL?`挑战成功！共使用 ${history.length} 步。`:message || (history.length>stepLimit?`已超过 ${stepLimit} 步，仍可继续尝试。`:'选择一个按钮，观察灯阵变化。');
+  $('status').classList.toggle('win',state===GOAL);
+  $('count').classList.toggle('over',history.length>stepLimit);
+}
+
+function choose(key) {
+  if(demoRunning)return;
+  if (state===GOAL) return;
+  history.push({key,before:state});
+  state=press(state,key);
+  render(history.length>stepLimit?`已超过 ${stepLimit} 步，仍可继续尝试。`:`第 ${history.length} 步：按下按钮 ${String(key).padStart(2,'0')}。`);
+}
+
+Array.from({length:6},(_,i)=>i).forEach(i=>{
+  const button=document.createElement('button');button.type='button';button.className='action';
+  button.innerHTML=`<span class="key">${String(i+1).padStart(2,'0')}</span><span><strong>按钮 ${String(i+1).padStart(2,'0')}</strong></span><span class="action-arrow">↗</span>`;
+  button.addEventListener('click',()=>choose(i+1));$('controls').append(button);
+});
+$('undo').addEventListener('click',()=>{stopDemo();const last=history.pop();if(last){state=last.before;render('已撤销上一步。')}});
+$('reset').addEventListener('click',()=>{stopDemo();state=START;history=[];render('已恢复初始盘面。')});
+window.addEventListener('keydown',e=>{
+  if (e.altKey||e.ctrlKey||e.metaKey||e.target instanceof HTMLButtonElement||e.target instanceof HTMLSelectElement||e.target instanceof HTMLInputElement) return;
+  if (/^[1-6]$/.test(e.key)) choose(Number(e.key));
+  if (e.key==='Backspace'){e.preventDefault();$('undo').click()}
+  if (e.key.toLowerCase()==='r')$('reset').click();
+});
+function newPuzzle(size) {
+  stopDemo();
+  N=size;
+  const requested=Number($('steps').value);
+  if(!Number.isInteger(requested)||requested<1||requested>100){
+    $('steps').value=stepLimit;
+    render('请输入 1–100 之间的整数步数。');return;
+  }
+  stepLimit=requested;
+  do {
+    SOLUTION=Array.from({length:stepLimit},()=>1+Math.floor(Math.random()*6));
+    // Avoid immediately cancelling the mirror/flip operations.
+    for(let i=1;i<SOLUTION.length;i++){
+      if(SOLUTION[i]>=3 && SOLUTION[i]===SOLUTION[i-1])SOLUTION[i]=1+Math.floor(Math.random()*2);
+    }
+    GOAL=Array.from({length:N*N},()=>Math.random()<.5?'0':'1').join('');
+    START=GOAL;
+    // Undo the reference path in reverse; ring moves require full inverse rotations.
+    for (const key of [...SOLUTION].reverse()) {
+      const repeats=key===1?4*(N-1)-1:key===2?4*(N-3)-1:1;
+      for(let i=0;i<repeats;i++) START=press(START,key);
+    }
+  } while(START===GOAL);
+  state=START;history=[];
+  $('episode').textContent=`${N} × ${N} 灯阵 · ${stepLimit} 步目标`;
+  showAnswer();
+  drawBoard($('target'),GOAL);render(`已生成 ${N} × ${N} 新题。`);
+}
+function showAnswer(){
+  $('stepLimit').textContent=` / ${stepLimit} 步`;
+  $('answer').innerHTML=`${SOLUTION.length} 步参考路径：`+SOLUTION.map((k,i)=>`<span class="answer-step" data-step="${i}">${String(k).padStart(2,'0')}</span>`).join(' → ');
+}
+function clearDemoMarks(){
+  document.querySelectorAll('.demo-active,.answer-step.active').forEach(el=>el.classList.remove('demo-active','active'));
+  document.querySelectorAll('.lamp.changed').forEach(el=>el.classList.remove('changed'));
+}
+function demoButtons(){
+  $('demoStart').disabled=demoRunning;
+  $('demoPause').disabled=!demoRunning;
+  $('demoPause').textContent=demoPaused?'继续':'暂停';
+  $('demoStop').disabled=!demoRunning;
+  document.querySelectorAll('#controls button').forEach(el=>el.disabled=demoRunning);
+}
+function stopDemo(message='演示已停止，可手动操作或重新开始。'){
+  clearTimeout(demoTimer);demoTimer=null;demoRunning=false;demoPaused=false;
+  clearDemoMarks();demoButtons();$('demoStatus').textContent=message;
+}
+function demoDelay(){return Number($('demoSpeed').value)||1200;}
+function demoStep(single=false){
+  if(!demoRunning||(!single&&demoPaused))return;
+  if(demoIndex>=SOLUTION.length){
+    stopDemo('演示完成：已到达目标盘面。');return;
+  }
+  clearDemoMarks();
+  const key=SOLUTION[demoIndex],before=state;
+  history.push({key,before});state=press(state,key);
+  render();
+  document.querySelectorAll('#controls button')[key-1].classList.add('demo-active');
+  document.querySelectorAll('.answer-step')[demoIndex].classList.add('active');
+  [...$('board').children].forEach((el,i)=>{if(before[i]!==state[i])el.classList.add('changed')});
+  demoIndex++;
+  $('demoStatus').textContent=`第 ${demoIndex} / ${SOLUTION.length} 步：按下按钮 ${String(key).padStart(2,'0')}。`;
+  $('status').textContent=demoIndex===SOLUTION.length?'已到达目标盘面。':`演示中：第 ${demoIndex} 步，按钮 ${String(key).padStart(2,'0')}。`;
+  if(single){
+    demoPaused=true;demoButtons();
+    if(demoIndex===SOLUTION.length){
+      demoRunning=false;demoPaused=false;demoButtons();
+      $('demoStatus').textContent+= ' 演示完成，已到达目标。';
+    }
+  }else demoTimer=setTimeout(demoStep,demoDelay());
+}
+$('demoStart').addEventListener('click',()=>{
+  stopDemo();state=START;history=[];demoIndex=0;demoRunning=true;
+  render('准备演示，当前为初始盘面。');demoButtons();
+  $('demoStatus').textContent='当前为初始盘面，准备播放第一步。';
+  demoTimer=setTimeout(demoStep,demoDelay());
+});
+$('demoSingle').addEventListener('click',()=>{
+  clearTimeout(demoTimer);demoTimer=null;
+  if(!demoRunning){
+    clearDemoMarks();state=START;history=[];demoIndex=0;demoRunning=true;render();
+  }
+  demoStep(true);
+});
+$('demoSpeed').addEventListener('change',()=>{
+  if(demoRunning&&!demoPaused){clearTimeout(demoTimer);demoTimer=setTimeout(demoStep,demoDelay());}
+});
+$('demoPause').addEventListener('click',()=>{
+  if(!demoRunning)return;
+  demoPaused=!demoPaused;clearTimeout(demoTimer);demoButtons();
+  $('demoStatus').textContent=demoPaused?`已暂停在第 ${demoIndex} / ${SOLUTION.length} 步。`:'继续演示…';
+  if(!demoPaused)demoTimer=setTimeout(demoStep,demoDelay());
+});
+$('demoStop').addEventListener('click',()=>stopDemo());
+$('steps').addEventListener('change',()=>newPuzzle(N));
+$('size').addEventListener('change',()=>newPuzzle(Number($('size').value)));
+$('newPuzzle').addEventListener('click',()=>newPuzzle(N));
+showAnswer();
+drawBoard($('target'),GOAL);
+render();
+
+</script>
+</body>
+</html>
